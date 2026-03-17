@@ -1,0 +1,56 @@
+[
+{
+"name":"Dr Emily Smith",
+"specialty":"heart",
+"body_part":["heart","chest"],
+"slots":["2026-03-20 10:00","2026-03-22 11:00"]
+},
+{
+"name":"Dr Raj Patel",
+"specialty":"skin",
+"body_part":["skin","rash"],
+"slots":["2026-03-21 12:00","2026-03-23 15:00"]
+},
+{
+"name":"Dr Daniel Lee",
+"specialty":"bones",
+"body_part":["knee","joint","back"],
+"slots":["2026-03-20 09:00","2026-03-22 13:00"]
+},
+{
+"name":"Dr Maria Garcia",
+"specialty":"eyes",
+"body_part":["eye","vision"],
+"slots":["2026-03-21 09:30","2026-03-23 14:30"]
+},
+{
+"name":"Dr Emily Smith",
+"specialty":"Cardiology",
+"body_part":["heart","chest"],
+"slots":["2026-03-20 10:00","2026-03-22 11:00"]
+},
+{
+"name":"Dr John Carter",
+"specialty":"Cardiology",
+"body_part":["heart","chest"],
+"slots":["2026-03-21 09:00","2026-03-23 14:00"]
+},
+{
+"name":"Dr Daniel Lee",
+"specialty":"Orthopedics",
+"body_part":["knee","leg","bone"],
+"slots":["2026-03-20 09:00","2026-03-22 13:00"]
+},
+{
+"name":"Dr Sarah Miller",
+"specialty":"Orthopedics",
+"body_part":["knee","leg","bone"],
+"slots":["2026-03-21 11:00","2026-03-24 15:00"]
+},
+{
+"name":"Dr Lisa Brown",
+"specialty":"Dermatology",
+"body_part":["skin","rash","allergy"],
+"slots":["2026-03-25 12:00","2026-03-26 14:00"]
+}
+]

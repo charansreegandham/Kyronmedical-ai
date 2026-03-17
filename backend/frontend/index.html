@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Kyron Medical AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="chat-section">
+
+<h2>Kyron Medical Assistant</h2>
+
+<div id="chatbox"></div>
+
+<div class="chat-input">
+<input id="msg" placeholder="Ask something or describe your issue...">
+<button onclick="send()">Send</button>
+</div>
+
+</div>
+
+<div class="booking-section">
+
+<h2>Book Appointment</h2>
+
+<input id="problem" placeholder="Describe your issue">
+
+<input id="fname" placeholder="First Name">
+<input id="lname" placeholder="Last Name">
+<input id="dob" placeholder="DOB">
+<input id="phone" placeholder="Phone">
+<input id="email" placeholder="Email">
+
+<button onclick="findDoctor()">Find Doctor</button>
+<button id="continueCallBtn">Continue by Phone</button>
+
+<div id="appointment"></div>
+
+</div>
+
+</div>
+
+<script src="chat.js"></script>
+
+</body>
+</html>
